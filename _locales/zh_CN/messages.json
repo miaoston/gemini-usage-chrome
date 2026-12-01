@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Gemini 用量速览"
+  },
+  "extDescription": {
+    "message": "在 Gemini 聊天页查看 5 小时用量、本周额度用量和重置时间。"
+  }
+}
